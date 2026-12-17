@@ -1,0 +1,13 @@
+name = "vcc"
+version = "7.0.0"
+defaultTargets = ["VCCTheory"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.19.0"
+
+[[lean_lib]]
+name = "VCCTheory"
+roots = ["Identifiability", "Prediction", "Certificate", "Variation", "Realization", "Sharpness", "DimensionOne", "IntervalLine", "NearLine", "Example", "Cost", "Lift", "Exact", "Synthesis", "Binary", "Joint", "Steps", "Intervals", "Diversity", "Fixed", "Incidence", "Colour", "Coordinates", "Relative", "Lens", "PlaneTransfer", "Guard", "Links", "GridSites", "GridSound", "LinePartition", "SharpGrid", "TwoTargets", "Corner", "Residue", "Loom", "Assembly", "RobustGrid", "Reduction", "Slots", "Shifted", "Sandwich", "Attainable", "EuclidCore", "EuclidPlane", "EuclidGram", "EuclidHex", "Nearest", "Margin", "Pieces", "Records", "Circular", "Compact", "LineMargin", "EasierSet", "Obstruct", "ObstructUniform", "Classify", "Infer", "PathWalk", "GridMore", "BinaryGrid", "GridPerturb", "Audit"]
+moreLeanArgs = ["-DwarningAsError=true"]

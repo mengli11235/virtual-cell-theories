@@ -1,0 +1,7 @@
+joint.json joint 2 pairwise 1
+alternating.json joint 1 pairwise 1
+PASS 56 sharp examples for the joint to pairwise factor
+PASS 100 finite tables checked by exhaustive path maximization and column shifts
+PASS 14 geometric grids, optimal alternating margin 1/(3k) at H=1
+PASS 100 grids with prescribed nearest distances and exact threshold checks
+PASS constant normalized gap A=1, t0=1/4, nearest distances 4 and 4

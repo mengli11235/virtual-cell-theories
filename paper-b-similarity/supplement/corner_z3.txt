@@ -1,0 +1,8 @@
+corner_K4 350 sites 418 queries, witness discrepancy 1/14
+corner_K4 exact unsat
+corner_K4 strict unsat
+corner_K4 closed sat
+corner_minus 319 sites 380 queries, witness discrepancy 0
+corner_minus exact sat
+corner_minus strict sat
+corner_minus closed sat

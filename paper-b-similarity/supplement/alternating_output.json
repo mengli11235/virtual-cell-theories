@@ -1,0 +1,197 @@
+{
+  "H": "1",
+  "P": "1",
+  "slopes": [
+    [
+      "-1/3",
+      "1/3",
+      "-1/3"
+    ],
+    [
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "correction_slopes": [
+    "0",
+    "2/3",
+    "2/3"
+  ],
+  "c": [
+    [
+      "1/3",
+      "1/3",
+      "1"
+    ],
+    [
+      "0",
+      "2/3",
+      "2/3"
+    ]
+  ],
+  "d": [
+    [
+      "5/3",
+      "5/3",
+      "2"
+    ],
+    [
+      "29/18",
+      "16/9",
+      "16/9"
+    ]
+  ],
+  "axis": [
+    "0",
+    "9"
+  ],
+  "normalized_radii": [
+    [
+      "13/8",
+      "19/12",
+      "3/2",
+      "1"
+    ],
+    [
+      "29/18",
+      "29/18",
+      "13/9",
+      "10/9"
+    ]
+  ],
+  "records": [
+    {
+      "group": 0,
+      "segment": 0,
+      "label": "1/3",
+      "d": "5/3",
+      "height_squared": "8/3",
+      "axis": "0",
+      "line_site": "5/3",
+      "lo": "-2/3",
+      "hi": "4/3"
+    },
+    {
+      "group": 0,
+      "segment": 0,
+      "label": "-1/3",
+      "d": "5/3",
+      "height_squared": "8/3",
+      "axis": "0",
+      "line_site": "-5/3",
+      "lo": "-4/3",
+      "hi": "2/3"
+    },
+    {
+      "group": 0,
+      "segment": 1,
+      "label": "1/3",
+      "d": "5/3",
+      "height_squared": "8/3",
+      "axis": "0",
+      "line_site": "5/3",
+      "lo": "-2/3",
+      "hi": "4/3"
+    },
+    {
+      "group": 0,
+      "segment": 1,
+      "label": "-1/3",
+      "d": "5/3",
+      "height_squared": "8/3",
+      "axis": "0",
+      "line_site": "-5/3",
+      "lo": "-4/3",
+      "hi": "2/3"
+    },
+    {
+      "group": 0,
+      "segment": 2,
+      "label": "1",
+      "d": "2",
+      "height_squared": "3",
+      "axis": "0",
+      "line_site": "2",
+      "lo": "0",
+      "hi": "2"
+    },
+    {
+      "group": 0,
+      "segment": 2,
+      "label": "-1",
+      "d": "2",
+      "height_squared": "3",
+      "axis": "0",
+      "line_site": "-2",
+      "lo": "-2",
+      "hi": "0"
+    },
+    {
+      "group": 1,
+      "segment": 0,
+      "label": "0",
+      "d": "29/18",
+      "height_squared": "841/324",
+      "axis": "9",
+      "line_site": "191/18",
+      "lo": "-1",
+      "hi": "1"
+    },
+    {
+      "group": 1,
+      "segment": 0,
+      "label": "0",
+      "d": "29/18",
+      "height_squared": "841/324",
+      "axis": "9",
+      "line_site": "133/18",
+      "lo": "-1",
+      "hi": "1"
+    },
+    {
+      "group": 1,
+      "segment": 1,
+      "label": "2/3",
+      "d": "16/9",
+      "height_squared": "220/81",
+      "axis": "9",
+      "line_site": "97/9",
+      "lo": "-1/3",
+      "hi": "5/3"
+    },
+    {
+      "group": 1,
+      "segment": 1,
+      "label": "-2/3",
+      "d": "16/9",
+      "height_squared": "220/81",
+      "axis": "9",
+      "line_site": "65/9",
+      "lo": "-5/3",
+      "hi": "1/3"
+    },
+    {
+      "group": 1,
+      "segment": 2,
+      "label": "2/3",
+      "d": "16/9",
+      "height_squared": "220/81",
+      "axis": "9",
+      "line_site": "97/9",
+      "lo": "-1/3",
+      "hi": "5/3"
+    },
+    {
+      "group": 1,
+      "segment": 2,
+      "label": "-2/3",
+      "d": "16/9",
+      "height_squared": "220/81",
+      "axis": "9",
+      "line_site": "65/9",
+      "lo": "-5/3",
+      "hi": "1/3"
+    }
+  ]
+}

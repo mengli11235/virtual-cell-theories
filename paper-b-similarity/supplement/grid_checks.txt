@@ -1,0 +1,12 @@
+K4 240 sites 242 requests, witness error 1/14
+exact unsat
+strict unsat
+closed sat
+K4minus 219 sites 220 requests, witness error 0
+exact sat
+strict sat
+closed sat
+PASS 5460 ordered lists, signed partition vs bounded path dynamic program
+PASS 63 routed subgraphs of K4, three real feasibility checks each
+PASS padded K4 scale 2 482 sites, strict bound infeasible
+PASS padded K4 scale 3 724 sites, strict bound infeasible

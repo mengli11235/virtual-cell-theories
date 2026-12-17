@@ -1,0 +1,9 @@
+cycle unsat colour enumeration agrees
+path sat colour enumeration agrees
+fano unsat colour enumeration agrees
+fano_removed sat colour enumeration agrees
+PASS absolute rational table and a perturbation by 1/500
+PASS all 63 nonempty labelled graphs on four vertices against the inverse solver
+PASS all 1023 nonempty triple systems on five vertices at two thresholds
+PASS odd cycles and wheels for rim sizes 3, 5, 7, 9 with every deletion
+PASS numerical antipodes for all three edges of an equilateral output triangle

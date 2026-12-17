@@ -1,0 +1,5 @@
+PASS two targets on all 63 nonempty subgraphs of the routed K4
+K4 scale 2 witness discrepancy 1/2
+K4 scale 3 witness discrepancy 1/4
+K4 scale 6 witness discrepancy 1/10
+K4 scale 11 witness discrepancy 1/20

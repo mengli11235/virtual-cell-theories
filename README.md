@@ -15,7 +15,7 @@ In a latent linear model, the response of a new cell context splits into a part 
 
 ### B. When does similarity to measured contexts determine predictability?
 
-*Inverse Lipschitz recovery with free and fixed sample geometry.* [PDF](https://www.meng.science/assets/papers/virtual-cell-similarity-li-meng.pdf), proofs in [`paper-b-similarity`](paper-b-similarity)
+*Inverse Lipschitz recovery with free and fixed sample geometry.* [PDF](https://www.meng.science/assets/papers/virtual-cell-similarity-li-meng.pdf), proofs in [`paper-b-similarity`](paper-b-similarity), numerical checks in [`paper-b-similarity/supplement`](paper-b-similarity/supplement)
 
 If similar cells respond alike, the distance to the most similar measured context bounds the error that can be guaranteed. The paper shows when that distance decides which of two contexts is easier to predict, when it does not, and why planning with fixed reference contexts becomes a colouring problem.
 
@@ -47,7 +47,11 @@ lake exe cache get                           # downloads the compiled Mathlib
 lake build                                   # compiles every module and runs Audit.lean
 ```
 
-`Audit.lean` is the slowest file and can take several minutes. The numerical supplement mentioned in Appendix G of paper B is not part of this repository. No result depends on it.
+`Audit.lean` is the slowest file and can take several minutes.
+
+## Numerical supplement of paper B
+
+[`paper-b-similarity/supplement`](paper-b-similarity/supplement) is the supplement that Appendix G of paper B refers to. It holds Python programs, synthetic instances and their transcripts, which cross-check the grid construction of Theorem 24 and the fixed-geometry results on small cases. Its own README lists every command. No theorem depends on it.
 
 ## Citation
 

@@ -1,0 +1,146 @@
+# Full rerun of the supplement, 17 December 2026. Python 3.12.3, z3-solver 5.5.0. Each command was run from this folder.
+$ python3 corners.py
+corner_K4 350 sites 418 queries, witness discrepancy 1/14
+corner_K4 exact unsat
+corner_K4 strict unsat
+corner_K4 closed sat
+corner_minus 319 sites 380 queries, witness discrepancy 0
+corner_minus exact sat
+corner_minus strict sat
+corner_minus closed sat
+exit 0 (1 s)
+$ python3 corners.py --z3
+corner_K4 350 sites 418 queries, witness discrepancy 1/14
+corner_K4 exact unsat
+corner_K4 strict unsat
+corner_K4 closed sat
+corner_minus 319 sites 380 queries, witness discrepancy 0
+corner_minus exact sat
+corner_minus strict sat
+corner_minus closed sat
+exit 0 (6 s)
+$ python3 test_corners.py
+PASS all 63 nonempty routed K4 subgraphs with 189 exact real feasibility tests
+PASS scale 1 350 sites 418 queries, shifted witness 1/14
+PASS scale 2 702 sites 836 queries, shifted witness 1/14
+PASS scale 3 1054 sites 1254 queries, shifted witness 1/14
+PASS scale 1 319 sites 380 queries, shifted witness 0
+PASS scale 2 639 sites 760 queries, shifted witness 0
+PASS scale 3 959 sites 1140 queries, shifted witness 0
+PASS reflections, coordinate transposition and reversed edge directions
+PASS distance ties removed and shared nearest distance 43/4
+exit 0 (8 s)
+$ python3 test_grid.py
+K4 240 sites 242 requests, witness error 1/14
+exact unsat
+strict unsat
+closed sat
+K4minus 219 sites 220 requests, witness error 0
+exact sat
+strict sat
+closed sat
+PASS 5460 ordered lists, signed partition vs bounded path dynamic program
+PASS 63 routed subgraphs of K4, three real feasibility checks each
+PASS padded K4 scale 2 482 sites, strict bound infeasible
+PASS padded K4 scale 3 724 sites, strict bound infeasible
+exit 0 (9 s)
+$ python3 two.py
+PASS two targets on all 63 nonempty subgraphs of the routed K4
+K4 scale 2 witness discrepancy 1/2
+K4 scale 3 witness discrepancy 1/4
+K4 scale 6 witness discrepancy 1/10
+K4 scale 11 witness discrepancy 1/20
+exit 0 (0 s)
+$ python3 fixed.py cycle.json
+{
+  "status": "unsat"
+}
+exit 0 (0 s)
+$ python3 fixed.py path.json
+    [
+      "21/2",
+      "10"
+    ],
+    [
+      "21/2",
+      "10"
+    ],
+    [
+      "11",
+      "11"
+    ]
+  ],
+  "checked": true
+}
+exit 0 (1 s)
+$ python3 test_fixed.py
+cycle unsat colour enumeration agrees
+path sat colour enumeration agrees
+fano unsat colour enumeration agrees
+fano_removed sat colour enumeration agrees
+PASS absolute rational table and a perturbation by 1/500
+PASS all 63 nonempty labelled graphs on four vertices against the inverse solver
+PASS all 1023 nonempty triple systems on five vertices at two thresholds
+PASS odd cycles and wheels for rim sizes 3, 5, 7, 9 with every deletion
+PASS numerical antipodes for all three edges of an equilateral output triangle
+exit 0 (0 s)
+$ python3 profiles.py joint.json
+      "hi": "3"
+    },
+    {
+      "group": 2,
+      "segment": 1,
+      "label": "-1",
+      "d": "7/3",
+      "height_squared": "40/9",
+      "axis": "24",
+      "line_site": "65/3",
+      "lo": "-3",
+      "hi": "1"
+    }
+  ]
+}
+exit 0 (0 s)
+$ python3 profiles.py nearest.json
+      "segment": 2,
+      "label": "-4",
+      "d": "5",
+      "height_squared": "9",
+      "axis": "18",
+      "line_site": "13",
+      "lo": "-8",
+      "hi": "0"
+    }
+  ],
+  "drops": [
+    "4",
+    "3"
+  ]
+}
+exit 0 (0 s)
+$ python3 profiles.py alternating.json
+      "hi": "5/3"
+    },
+    {
+      "group": 1,
+      "segment": 2,
+      "label": "-2/3",
+      "d": "16/9",
+      "height_squared": "220/81",
+      "axis": "9",
+      "line_site": "65/9",
+      "lo": "-5/3",
+      "hi": "1/3"
+    }
+  ]
+}
+exit 0 (0 s)
+$ python3 test_profiles.py
+joint.json joint 2 pairwise 1
+alternating.json joint 1 pairwise 1
+PASS 56 sharp examples for the joint to pairwise factor
+PASS 100 finite tables checked by exhaustive path maximization and column shifts
+PASS 14 geometric grids, optimal alternating margin 1/(3k) at H=1
+PASS 100 grids with prescribed nearest distances and exact threshold checks
+PASS constant normalized gap A=1, t0=1/4, nearest distances 4 and 4
+exit 0 (4 s)

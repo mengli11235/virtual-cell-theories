@@ -1,0 +1,9 @@
+PASS all 63 nonempty routed K4 subgraphs with 189 exact real feasibility tests
+PASS scale 1 350 sites 418 queries, shifted witness 1/14
+PASS scale 2 702 sites 836 queries, shifted witness 1/14
+PASS scale 3 1054 sites 1254 queries, shifted witness 1/14
+PASS scale 1 319 sites 380 queries, shifted witness 0
+PASS scale 2 639 sites 760 queries, shifted witness 0
+PASS scale 3 959 sites 1140 queries, shifted witness 0
+PASS reflections, coordinate transposition and reversed edge directions
+PASS distance ties removed and shared nearest distance 43/4
